@@ -1,0 +1,28 @@
+## venv-stock
+docling-parse 7.28.0, pypdfium2 5.15.2
+set on                               pdfium       size                worst pt   words           editor image
+/Rotate 90 on /Pages                 90, 792x612  612x792 / 792x612      548.6   3 / 3      612x792 / 792x612
+/Rotate 180 on /Pages                180, 612x792 612x792 / 612x792      545.2   3 / 3      612x792 / 612x792
+/Rotate 270 on /Pages                270, 792x612 612x792 / 792x612      548.6   3 / 3      612x792 / 792x612
+/Rotate -90 on /Pages                270, 792x612 612x792 / 792x612      548.6   3 / 3      612x792 / 792x612
+/CropBox on /Pages                   0, 412x542   612x792 / 412x542      150.0   3 / 3      612x792 / 412x542
+/CropBox /Rotate 90 on /Pages        90, 542x412  612x792 / 542x412      447.2   3 / 3      612x792 / 542x412
+/Rotate 90 on the grandparent        90, 792x612  612x792 / 792x612      548.6   3 / 3      612x792 / 792x612
+/Rotate 90 on /Pages, 2 pages        90, 792x612  792x612 / 792x612        0.0   3 / 3      612x792 / 792x612
+/Resources on /Pages                 0, 612x792   612x792 / 612x792        0.0   3 / 3      612x792 / 612x792
+/Resources on the grandparent        0, 612x792   612x792 / 612x792        n/a   0 / 3      612x792 / 612x792
+/Resources on grandparent, 2 pages   0, 612x792   612x792 / 612x792        0.0   3 / 3      612x792 / 612x792
+## docling-parse-fix/.venv
+docling-parse 7.28.0, pypdfium2 5.14.0
+set on                               pdfium       size                worst pt   words           editor image
+/Rotate 90 on /Pages                 90, 792x612  792x612 / 792x612        0.0   3 / 3      792x612 / 792x612
+/Rotate 180 on /Pages                180, 612x792 612x792 / 612x792        0.0   3 / 3      612x792 / 612x792
+/Rotate 270 on /Pages                270, 792x612 792x612 / 792x612        0.0   3 / 3      792x612 / 792x612
+/Rotate -90 on /Pages                270, 792x612 792x612 / 792x612        0.0   3 / 3      792x612 / 792x612
+/CropBox on /Pages                   0, 412x542   412x542 / 412x542        0.0   3 / 3      412x542 / 412x542
+/CropBox /Rotate 90 on /Pages        90, 542x412  542x412 / 542x412        0.0   3 / 3      542x412 / 542x412
+/Rotate 90 on the grandparent        90, 792x612  792x612 / 792x612        0.0   3 / 3      792x612 / 792x612
+/Rotate 90 on /Pages, 2 pages        90, 792x612  792x612 / 792x612        0.0   3 / 3      792x612 / 792x612
+/Resources on /Pages                 0, 612x792   612x792 / 612x792        0.0   3 / 3      612x792 / 612x792
+/Resources on the grandparent        0, 612x792   612x792 / 612x792        0.0   3 / 3      612x792 / 612x792
+/Resources on grandparent, 2 pages   0, 612x792   612x792 / 612x792        0.0   3 / 3      612x792 / 612x792
